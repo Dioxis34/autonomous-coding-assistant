@@ -1,0 +1,15 @@
+# Secrets — never commit real API keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Agent scratch workspaces (created at runtime under the OS temp dir)
+agent_ws_*/
+_agent_snippet.py
+
+# Demo fixtures — kept local only
+examples/

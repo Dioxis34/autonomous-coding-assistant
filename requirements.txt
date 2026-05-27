@@ -1,0 +1,6 @@
+# Direct dependencies, pinned to the versions verified on Python 3.14.
+# (Transitive packages are resolved by pip.)
+anthropic==0.104.1
+streamlit==1.57.0
+tavily-python==0.7.24
+python-dotenv==1.2.2
